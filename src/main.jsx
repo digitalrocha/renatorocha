@@ -41,7 +41,7 @@ function App() {
   const activeStats = isPT ? [['+5 anos', 'de experiência'], ['+R$ 1 mi', 'geridos em contas'], ['+100', 'contas e empresas'], ['Top 10', 'profissionais da Workana']] : stats
   const ui = isPT ? {
     nav: ['Diferenciais', 'Sobre Renato', 'Resultados', 'Serviços', 'Testemunhos'],
-    headerCta: 'Fale com especialista',
+    headerCta: 'Fale com um especialista',
     pill: 'Gestor de tráfego e web design',
     heroTitle: <>Transformo cliques em <strong>clientes reais.</strong></>,
     heroText: <>Sou gestor de tráfego com mais de <b>cinco anos de experiência</b>. Crio campanhas no Google Ads e Meta Ads, além de sites profissionais que ajudam empresas a gerar confiança e novos negócios no Brasil e em Portugal.</>,
@@ -71,7 +71,7 @@ function App() {
     finalSmall: 'Sem compromisso · Atendimento pelo WhatsApp',
   } : {
     nav: ['Diferenciais', 'Sobre Renato', 'Resultados', 'Serviços', 'Depoimentos'],
-    headerCta: 'Fale com especialista', pill: 'Gestor de tráfego e web design', heroTitle: <>Transformo cliques em <strong>clientes reais.</strong></>,
+    headerCta: 'Fale com um especialista', pill: 'Gestor de tráfego e web design', heroTitle: <>Transformo cliques em <strong>clientes reais.</strong></>,
     heroText: <>Sou gestor de tráfego com mais de <b>cinco anos de experiência</b>. Crio campanhas no Google Ads e Meta Ads, além de sites profissionais que ajudam empresas a gerar confiança e novos negócios no Brasil e em Portugal.</>, heroCta: 'Fale com um especialista', heroNote: 'Atendimento direto, estratégia clara e foco em captação de clientes.', why: 'POR QUE TRABALHAR COM RENATO ROCHA', whyText: 'Meu trabalho foge das métricas de vaidade. Construo estratégias baseadas em dados, experiência e acompanhamento próximo.', aboutLabel: 'SOBRE RENATO ROCHA', aboutTitle: <>Experiência para<br /><em>fazer você crescer.</em></>, aboutP1: <>Sou gestor de tráfego com mais de <strong>cinco anos de experiência</strong>. Já fui Top 10 entre os profissionais da Workana e já gerenciei diversas contas em vários segmentos.</>, aboutP2: <>Além de tráfego pago, também trabalho com web design. Estou cursando o último semestre de Marketing para unir estratégia, comunicação e execução em cada projeto.</>, directCta: 'Falar diretamente comigo', resultLabel: 'RESULTADOS POR SEGMENTO', resultTitle: <>Performance acima da média<br /><em>em diferentes nichos.</em></>, resultText: 'Cases reais de campanhas desenvolvidas com estratégia, rastreamento e acompanhamento contínuo.', helpLabel: 'COMO POSSO AJUDAR', helpTitle: 'Uma estratégia de ponta a ponta.', helpText: 'Do planejamento da campanha até a análise das vendas no seu sistema.', highlightLabel: 'DESTAQUE DE RESULTADO / 01', highlightTitle: <>CPL de <em>R$ 2,12</em> em instituição de ensino.</>, highlightText: 'Uma campanha construída com segmentação, rastreamento e otimização para encontrar alunos com maior intenção.', testimonialLabel: 'DEPOIMENTOS', testimonialTitle: <>Veja o que nossos parceiros<br /><em>falam do trabalho.</em></>, testimonialText: 'Relacionamentos construídos com resultado, transparência e comunicação próxima.', finalTitle: <>Pronto para escalar suas vendas<br /><em>com previsibilidade?</em></>, finalText: 'Fale diretamente pelo WhatsApp. Vamos entender o cenário atual da sua empresa e orientar os próximos passos.', finalSmall: 'Sem compromisso · Atendimento pelo WhatsApp',
   }
   return <div className="app" id="inicio">
