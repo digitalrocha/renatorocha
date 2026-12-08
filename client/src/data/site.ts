@@ -4,10 +4,10 @@
  */
 
 export const site = {
-  brand: "Digital Rocha Ads",
+  brand: "Renato Rocha",
   name: "Renato Rocha",
-  role: "Especialista em tráfego pago",
-  tagline: "Transformamos cliques em clientes reais.",
+  role: "Gestor de tráfego pago",
+  tagline: "Transformo cliques em clientes reais.",
 
   /**
    * WhatsApp no formato internacional, somente dígitos (ex.: "5521999999999").
@@ -15,7 +15,7 @@ export const site = {
    */
   whatsapp: "5577988180629",
   whatsappMessage:
-    "Olá, vim pelo site da Digital Rocha Ads e gostaria de falar com um especialista.",
+    "Olá, Renato! Vim pelo seu site e gostaria de falar sobre gestão de tráfego pago.",
 
   /** E-mail de contato (ex.: "contato@seudominio.com.br"). */
   email: "",

@@ -13,7 +13,7 @@ import { Services } from "@/components/site/Services";
 import { Testimonials } from "@/components/site/Testimonials";
 import { whatsappLink } from "@/data/site";
 
-const title = "Digital Rocha Ads | Tráfego Pago para Vender Mais";
+const title = "Renato Rocha | Gestor de Tráfego Pago";
 
 export default function Home() {
   useEffect(() => {

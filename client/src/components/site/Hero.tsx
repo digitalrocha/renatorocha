@@ -58,9 +58,9 @@ export function Hero() {
 
             <Reveal delay={160}>
               <p className="mt-7 max-w-xl text-[1.05rem] leading-relaxed text-paper/70">
-                A {site.brand} cria e gerencia campanhas no Google Ads e Meta
-                Ads focadas em gerar leads qualificados, reduzir seu custo por
-                cliente e aumentar suas vendas com previsibilidade.
+                Eu crio e gerencio campanhas no Google Ads e Meta Ads focadas em
+                gerar leads qualificados, reduzir seu custo por cliente e
+                aumentar suas vendas com previsibilidade.
               </p>
             </Reveal>
 
