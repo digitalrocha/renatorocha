@@ -2,152 +2,59 @@ import React from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 
-const whatsapp = 'https://wa.me/5577988180629?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Renato%20Rocha%20e%20quero%20entender%20como%20melhorar%20meus%20resultados.'
+const whatsapp = 'https://wa.me/5577988180629?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Renato%20Rocha%20e%20gostaria%20de%20falar%20sobre%20tr%C3%A1fego%20pago.'
 
-function ArrowUpRight() {
-  return <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" /></svg>
-}
+function Arrow({ up = false }) { return <svg viewBox="0 0 18 18" aria-hidden="true"><path d={up ? 'M4 14 14 4M6 4h8v8' : 'M2 9h13M10 4l5 5-5 5'} /></svg> }
+function Check() { return <svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9 3.2 3.2L15 4.8" /></svg> }
+function Logo() { return <a className="logo" href="#inicio"><span className="logo-symbol">R</span><span>RENATO <b>ROCHA</b></span></a> }
 
-function ArrowRight() {
-  return <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
-}
-
-function Check() {
-  return <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8.5 3 3L13 4.5" /></svg>
-}
-
-function Spark() {
-  return <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 1.8 1.6 7.2L21 12l-7.4 1.6L12 21l-1.6-7.4L3 12l7.4-3L12 1.8Z" /></svg>
-}
-
-function Logo() {
-  return (
-    <a className="logo" href="#top" aria-label="Renato Rocha, início">
-      <span className="logo-mark"><span>R</span><i /></span>
-      <span className="logo-type">RENATO <b>ROCHA</b></span>
-    </a>
-  )
-}
-
-const proofItems = [
-  ['+100', 'empresas atendidas'],
-  ['R$ 100k+', 'em mídia gerenciada / mês'],
-  ['5.0', 'avaliação no Google'],
-]
-
-const differentiators = [
-  { number: '01', title: 'Decisão guiada por dados', text: 'A estratégia começa no número certo: margem, ticket, taxa de fechamento e custo máximo por cliente.' },
-  { number: '02', title: 'Otimização que não para', text: 'Campanhas são acompanhadas de perto para encontrar oportunidades, cortar desperdícios e escalar o que funciona.' },
-  { number: '03', title: 'Visão de funil completo', text: 'Anúncio é só a entrada. Conectamos mídia, página e comercial para transformar atenção em receita.' },
-  { number: '04', title: 'Conversa sem intermediários', text: 'Você fala direto com quem pensa e opera a estratégia. Clareza, agilidade e responsabilidade pelo resultado.' },
-]
-
+const stats = [['+100', 'empresas atendidas'], ['R$ 100 mil+', 'gerenciados em anúncios / mês'], ['5.0', 'avaliação no Google'], ['Top 10', 'profissionais Workana Brasil']]
 const services = [
-  { tag: '01 / Aquisição', title: 'Google Ads', text: 'Campanhas de pesquisa, Performance Max e remarketing para capturar a demanda de quem já está pronto para comprar.', accent: 'cyan' },
-  { tag: '02 / Demanda', title: 'Meta Ads', text: 'Criativos e campanhas para gerar atenção, desejo e oportunidades no Facebook e Instagram.', accent: 'violet' },
-  { tag: '03 / Medição', title: 'Analytics & Tracking', text: 'GTM, Pixel, eventos e dashboards para você saber de onde vem cada oportunidade e cada venda.', accent: 'lime' },
-  { tag: '04 / Estratégia', title: 'Crescimento', text: 'Diagnóstico do funil, alinhamento comercial e plano de ação para a mídia trabalhar a favor do negócio.', accent: 'orange' },
+  ['Google Ads', 'Campanhas de Pesquisa, Display e Performance Max estruturadas para captar a demanda ativa do seu mercado.'],
+  ['Meta Ads', 'Facebook e Instagram com criativos, segmentação e campanhas focadas na geração de oportunidades.'],
+  ['Web Analytics', 'GTM, Pixel e API de Conversões para garantir que cada centavo investido seja rastreado.'],
+  ['Gestão Estratégica', 'Alinhamento de metas, acompanhamento comercial e decisões que melhoram o funil de vendas.'],
 ]
-
+const team = [
+  { name: 'Renato Rocha', role: 'CEO · Gestão Estratégica', image: '/assets/foto-renato.webp', text: 'Especialista em Google Ads e arquitetura de dados. Foco na construção de processos escaláveis para os clientes.' },
+  { name: 'Daniela', role: 'Co-fundadora', image: '/assets/foto-daniela.jpg', text: 'Responsável pela comunicação visual e estratégia de marca, garantindo o melhor posicionamento nos anúncios.' },
+  { name: 'João Neto', role: 'Consultor Comercial', image: '/assets/joao-neto.jpg', text: 'Especialista em diagnóstico de marketing digital e estratégia de tráfego.' },
+]
+const cases = [
+  { image: '/assets/case-solar.jpg', title: 'Energia Solar', cpl: 'R$ 16,33', average: 'R$ 50+', economy: '67%', note: '3x mais eficiente que a média do mercado' },
+  { image: '/assets/case-estetica-real.png', title: 'Clínica de Estética', cpl: 'R$ 27,67', average: 'R$ 80+', economy: '65%', note: '3x mais eficiente que a média do mercado' },
+  { image: '/assets/case-ensino-real.png', title: 'Instituição de Ensino', cpl: 'R$ 2,12', average: 'R$ 15+', economy: '86%', note: '7x mais eficiente que a média do mercado' },
+]
 const testimonials = [
-  { quote: 'O Renato trouxe clareza para os números e transformou nossas campanhas em uma fonte previsível de oportunidades.', name: 'Danielle Zetter', role: 'Empresária' },
-  { quote: 'Atendimento próximo, pensamento estratégico e entrega de verdade. Hoje tomamos decisões com muito mais segurança.', name: 'Eneida Nascimento', role: 'Gestora de negócios' },
-  { quote: 'Um profissional extremamente comprometido. O diagnóstico foi preciso e os próximos passos ficaram muito claros.', name: 'Igor Matheus', role: 'Diretor comercial' },
+  ['Excelente profissional. Muito comprometido com os resultados e a transparência do trabalho.', 'Danielle Zetter'],
+  ['Um profissional excelente, super atencioso e bem dedicado! Entrega o que promete de verdade.', 'Eneida Nascimento'],
+  ['Ótimo atendimento, muito solícito e rigoroso com os prazos e entregas. Super recomendo.', 'Igor Matheus'],
 ]
 
 function App() {
-  return (
-    <div className="site-shell" id="top">
-      <div className="noise" />
-      <header className="header container">
-        <Logo />
-        <nav className="nav" aria-label="Navegação principal">
-          <a href="#metodo">Método</a>
-          <a href="#servicos">Serviços</a>
-          <a href="#resultados">Resultados</a>
-          <a href="#sobre">Sobre</a>
-        </nav>
-        <a className="header-cta" href={whatsapp} target="_blank" rel="noreferrer">Vamos conversar <ArrowUpRight /></a>
-        <a className="mobile-cta" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp">WA</a>
-      </header>
+  return <div className="app" id="inicio">
+    <header className="site-header"><div className="container header-inner"><Logo /><nav><a href="#diferenciais">Diferenciais</a><a href="#equipe">Equipe</a><a href="#resultados">Resultados</a><a href="#servicos">Serviços</a><a href="#depoimentos">Depoimentos</a></nav><a className="header-button" href={whatsapp} target="_blank" rel="noreferrer">Fale com especialista <Arrow up /></a><a className="mobile-menu" href={whatsapp} target="_blank" rel="noreferrer">WA</a></div></header>
 
-      <main>
-        <section className="hero container">
-          <div className="hero-copy">
-            <div className="eyebrow"><span className="eyebrow-dot" /> TRÁFEGO PAGO COM VISÃO DE NEGÓCIO</div>
-            <h1>Mais que cliques.<br /><em>Mais negócio.</em></h1>
-            <p className="hero-lead">Estratégia de aquisição para empresas que querem trocar achismo por crescimento mensurável, com campanhas que fazem sentido no caixa.</p>
-            <div className="hero-actions">
-              <a className="button button-primary" href={whatsapp} target="_blank" rel="noreferrer">Quero crescer com estratégia <ArrowUpRight /></a>
-              <a className="text-link" href="#resultados">Ver como funciona <ArrowRight /></a>
-            </div>
-            <div className="hero-footnote"><span className="mini-avatars"><i>R</i><i>+</i></span><span>Atendimento próximo, do diagnóstico à escala.</span></div>
-          </div>
-          <div className="hero-visual" aria-label="Painel visual de evolução de campanha">
-            <div className="visual-orbit orbit-one" /><div className="visual-orbit orbit-two" />
-            <div className="visual-glow" />
-            <div className="metric-card metric-main">
-              <div className="card-top"><span>Performance da conta</span><span className="live"><i /> ao vivo</span></div>
-              <div className="metric-value">+38,6<span>%</span></div>
-              <div className="metric-label">crescimento em oportunidades</div>
-              <div className="chart"><span style={{height:'28%'}} /><span style={{height:'34%'}} /><span style={{height:'32%'}} /><span style={{height:'48%'}} /><span style={{height:'43%'}} /><span style={{height:'62%'}} /><span style={{height:'57%'}} /><span className="active" style={{height:'82%'}} /><span style={{height:'74%'}} /></div>
-              <div className="chart-labels"><span>JAN</span><span>FEV</span><span>MAR</span><span>ABR</span><span>MAI</span><span>JUN</span></div>
-            </div>
-            <div className="metric-card metric-side"><span className="metric-icon"><Spark /></span><strong>R$ 77</strong><small>custo por lead</small><b>↓ 59% vs. antes</b></div>
-            <div className="metric-card metric-bottom"><span>ROI da mídia</span><strong>4,8x</strong><div className="progress"><i /></div></div>
-            <div className="visual-label"><span>ROCHA / 2024—26</span><strong>crescimento<br />com intenção.</strong></div>
-          </div>
-        </section>
+    <main>
+      <section className="hero container"><div className="hero-content"><span className="pill"><i /> Especialistas em tráfego pago</span><h1>Transformamos cliques em <strong>clientes reais.</strong></h1><p>Criamos e gerenciamos campanhas no <b>Google Ads e Meta Ads</b> focadas em gerar leads qualificados, reduzir seu custo por cliente e aumentar suas vendas de forma previsível.</p><a className="primary-button" href={whatsapp} target="_blank" rel="noreferrer">Falar com especialista no WhatsApp <Arrow up /></a><div className="hero-note"><span className="blue-check"><Check /></span><span>Estratégia orientada a dados e retorno sobre investimento.</span></div></div><div className="hero-media"><div className="hero-media-top"><span>Resultado de campanha</span><span className="verified">● verificado</span></div><img src="/assets/hero-case-results.png" alt="Resultados de uma campanha de tráfego pago" /><div className="hero-media-caption"><span>3,5 mil cliques</span><span>658 conversões</span><span>R$ 15,99 por conversão</span></div></div></section>
 
-        <section className="proof-strip">
-          <div className="container proof-inner">
-            <span className="proof-intro">A estratégia certa<br /><b>deixa sinais.</b></span>
-            {proofItems.map(([value, label]) => <div className="proof-item" key={label}><strong>{value}</strong><span>{label}</span></div>)}
-          </div>
-        </section>
+      <section className="stats"><div className="container stats-grid">{stats.map(([value, label]) => <div className="stat" key={label}><strong>{value}</strong><span>{label}</span></div>)}</div></section>
 
-        <section className="section container method-section" id="metodo">
-          <div className="section-kicker">01 / O método</div>
-          <div className="section-heading split-heading"><h2>Não compramos<br /><em>métrica bonita.</em></h2><p>Um bom anúncio chama atenção. Uma boa estratégia conecta essa atenção à próxima venda. É nessa diferença que o trabalho acontece.</p></div>
-          <div className="differentiator-grid">
-            {differentiators.map((item) => <article className="diff-card" key={item.number}><span className="diff-number">{item.number}</span><div className="diff-icon"><ArrowUpRight /></div><h3>{item.title}</h3><p>{item.text}</p></article>)}
-          </div>
-        </section>
+      <section className="section container" id="diferenciais"><div className="center-heading"><span className="section-label">POR QUE A RENATO ROCHA</span><h2>Tráfego que faz sentido<br /><em>para o seu negócio.</em></h2><p>Nosso trabalho foge das métricas de vaidade. Construímos máquinas de vendas baseadas em dados e acompanhamento próximo.</p></div><div className="feature-grid"><article><b>01</b><span className="feature-icon">⌁</span><h3>Segmentação Cirúrgica</h3><p>Não compramos cliques, compramos atenção de quem tem intenção de compra. Suas campanhas são desenhadas para o cliente ideal.</p></article><article><b>02</b><span className="feature-icon">↗</span><h3>Otimização Semanal</h3><p>Monitoramento ativo de segunda a sexta. Ajustamos lances, palavras-chave e criativos para garantir o melhor custo.</p></article><article><b>03</b><span className="feature-icon">◎</span><h3>Foco em Resultados</h3><p>Não olhamos apenas para cliques ou curtidas. O foco total é retorno sobre o investimento e vendas reais.</p></article><article><b>04</b><span className="feature-icon">⌖</span><h3>Estratégia Local ou Nacional</h3><p>Adaptamos o canal e a mensagem de acordo com o porte da sua cidade e o comportamento do seu consumidor.</p></article><article><b>05</b><span className="feature-icon">✓</span><h3>Transparência Total</h3><p>Você sabe exatamente onde seu dinheiro está sendo investido, com relatórios que impactam o negócio.</p></article><article><b>06</b><span className="feature-icon">◌</span><h3>Atendimento Próximo</h3><p>Você fala diretamente com quem opera suas contas. Sem intermediários e sem tickets demorados.</p></article></div></section>
 
-        <section className="results-section" id="resultados">
-          <div className="container">
-            <div className="section-kicker">02 / Na prática</div>
-            <div className="section-heading split-heading results-heading"><h2>O número que<br /><em>muda o jogo.</em></h2><p>Quando a operação ganha clareza, o investimento deixa de parecer um risco e passa a ser uma alavanca.</p></div>
-            <div className="case-study">
-              <div className="case-copy"><span className="case-label">ESTUDO DE CASO / SERVIÇO B2B</span><h3>De R$ 190 para <em>R$ 77</em> no custo por lead.</h3><p>Reestruturamos o rastreamento, reorganizamos a busca por intenção e devolvemos previsibilidade para a aquisição.</p><ul><li><Check /> Nova arquitetura de campanhas</li><li><Check /> Rastreamento de ponta a ponta</li><li><Check /> Otimização para leads qualificados</li></ul><a className="text-link light-link" href={whatsapp} target="_blank" rel="noreferrer">Quero um diagnóstico assim <ArrowRight /></a></div>
-              <div className="case-chart"><div className="bar-group"><div className="bar old"><span>R$ 190</span></div><small>ANTES</small></div><div className="bar-arrow">→</div><div className="bar-group"><div className="bar new"><span>R$ 77</span></div><small>DEPOIS</small></div><div className="case-saving"><strong>-59%</strong><span>de redução no CPL</span></div></div>
-            </div>
-          </div>
-        </section>
+      <section className="team-section" id="equipe"><div className="container"><div className="section-heading"><div><span className="section-label">QUEM ESTÁ POR TRÁS</span><h2>Gente experiente,<br /><em>perto do resultado.</em></h2></div><p>Profissionais dedicados a fazer o seu negócio crescer de forma sustentável e previsível.</p></div><div className="team-grid">{team.map((person, index) => <article className="person-card" key={person.name}>{person.image ? <img src={person.image} alt={person.name} /> : <div className="person-placeholder"><span>{person.name.slice(0,1)}</span></div>}<div className="person-body"><span className="person-index">0{index + 1}</span><h3>{person.name}</h3><strong>{person.role}</strong><p>{person.text}</p></div></article>)}</div></div></section>
 
-        <section className="section container services-section" id="servicos">
-          <div className="section-kicker">03 / O que eu faço</div>
-          <div className="section-heading split-heading"><h2>Da primeira impressão<br /><em>até a conversão.</em></h2><p>Uma operação de mídia não vive isolada. Cada entrega é pensada para encaixar no momento e na ambição do seu negócio.</p></div>
-          <div className="services-list">{services.map((service) => <article className={`service-row ${service.accent}`} key={service.title}><span className="service-tag">{service.tag}</span><h3>{service.title}</h3><p>{service.text}</p><a href={whatsapp} target="_blank" rel="noreferrer" aria-label={`Saiba mais sobre ${service.title}`}><ArrowUpRight /></a></article>)}</div>
-        </section>
+      <section className="case-section" id="resultados"><div className="container"><div className="section-heading"><div><span className="section-label">RESULTADOS POR SEGMENTO</span><h2>Performance acima da média<br /><em>em diferentes nichos.</em></h2></div><p>Cases reais de campanhas desenvolvidas com estratégia, rastreamento e acompanhamento contínuo.</p></div><div className="case-grid">{cases.map(item => <article className="case-card" key={item.title}><div className="case-image"><img src={item.image} alt={item.title} /><span>{item.title}</span></div><div className="case-body"><span className="case-label">CPL ALCANÇADO</span><strong>{item.cpl}</strong><div className="case-row"><span>Média: {item.average}</span><b>{item.economy} de economia</b></div><small>{item.note}</small></div></article>)}</div></div></section>
 
-        <section className="about-section" id="sobre">
-          <div className="container about-grid"><div className="about-portrait"><div className="portrait-grid" /><div className="portrait-initials">RR</div><span className="portrait-caption">estratégia<br />sem ruído</span></div><div className="about-copy"><div className="section-kicker">04 / Quem conduz</div><h2>Renato Rocha<br /><em>na operação.</em></h2><p>Especialista em Google Ads, Meta Ads e arquitetura de dados. Meu trabalho é tirar complexidade da frente e colocar clareza no lugar — para você saber o que fazer, por que fazer e onde o próximo resultado pode estar.</p><div className="about-signature">Renato Rocha <span>estratégia & crescimento</span></div><a className="button button-outline" href={whatsapp} target="_blank" rel="noreferrer">Falar direto comigo <ArrowUpRight /></a></div></div>
-        </section>
+      <section className="section container services" id="servicos"><div className="center-heading"><span className="section-label">NOSSAS ENTREGAS</span><h2>Uma solução de ponta a ponta.</h2><p>Do planejamento da campanha até a análise das vendas no seu sistema.</p></div><div className="service-list">{services.map(([title, text], index) => <article key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{text}</p></div><a href={whatsapp} target="_blank" rel="noreferrer"><Arrow /></a></article>)}</div></section>
 
-        <section className="section container testimonials-section">
-          <div className="section-kicker">05 / Vozes de quem viveu</div>
-          <div className="section-heading split-heading"><h2>Clareza que aparece<br /><em>no dia a dia.</em></h2><p>Resultado bom não é só um número no relatório. É a segurança de saber que as decisões estão sendo tomadas no lugar certo.</p></div>
-          <div className="testimonial-grid">{testimonials.map((item, index) => <article className="testimonial" key={item.name}><div className="stars">★★★★★</div><p>“{item.quote}”</p><div className="person"><span className="person-avatar">{item.name.split(' ').map(n => n[0]).join('')}</span><span><strong>{item.name}</strong><small>{item.role}</small></span><b>0{index + 1}</b></div></article>)}</div>
-        </section>
+      <section className="case-highlight"><div className="container highlight-grid"><div><span className="section-label">ESTUDO DE CASO / 01</span><h2>De R$ 190 para <em>R$ 77</em> no custo de lead.</h2><p>O cliente possuía um histórico de investimento, mas com um CPL alto e leads desqualificados.</p><ul><li><Check /> Reestruturação completa de tags e rastreamento.</li><li><Check /> Nova estrutura de busca focada em intenção.</li><li><Check /> Investimento ampliado com ROI positivo.</li></ul><a className="white-button" href={whatsapp} target="_blank" rel="noreferrer">Quero um diagnóstico <Arrow up /></a></div><div className="highlight-number"><div><span>CPL ANTERIOR</span><strong>R$ 190</strong></div><div className="number-arrow">→</div><div className="current"><span>CPL ATUAL</span><strong>R$ 77</strong></div><b>REDUÇÃO DE CUSTOS · 59%</b></div></div></section>
 
-        <section className="final-cta container"><div className="cta-mark"><span>R</span><i /></div><div className="section-kicker">06 / Próximo passo</div><h2>Seu próximo cliente<br />não precisa ser <em>um acaso.</em></h2><p>Me conte onde você está e onde quer chegar. A gente encontra o caminho mais inteligente entre os dois pontos.</p><a className="button button-primary button-large" href={whatsapp} target="_blank" rel="noreferrer">Conversar pelo WhatsApp <ArrowUpRight /></a><small>Sem compromisso. Uma conversa objetiva para entender o cenário.</small></section>
-      </main>
+      <section className="section container testimonials" id="depoimentos"><div className="center-heading"><span className="section-label">DEPOIMENTOS</span><h2>Veja o que nossos parceiros<br /><em>falam do trabalho.</em></h2><p>Relacionamentos construídos com resultado, transparência e comunicação próxima.</p></div><div className="testimonial-grid">{testimonials.map(([quote, name]) => <article key={name}><div className="stars">★★★★★</div><p>“{quote}”</p><strong>{name}</strong></article>)}</div></section>
 
-      <footer className="footer"><div className="container footer-inner"><Logo /><span>© 2026 Renato Rocha. Todos os direitos reservados.</span><a href="#top">Voltar ao topo ↑</a></div></footer>
-      <a className="floating-whatsapp" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Falar com Renato Rocha no WhatsApp">WA<span>Falar comigo</span></a>
-    </div>
-  )
+      <section className="final-cta"><div className="container"><span className="pill">Vagas limitadas para novos clientes</span><h2>Pronto para escalar suas vendas<br /><em>com previsibilidade?</em></h2><p>Fale diretamente pelo WhatsApp. Vamos entender o cenário atual da sua empresa e orientar os próximos passos.</p><a className="primary-button" href={whatsapp} target="_blank" rel="noreferrer">Falar com especialista no WhatsApp <Arrow up /></a><small>Sem compromisso · Atendimento pelo WhatsApp</small></div></section>
+    </main>
+    <footer><div className="container footer-inner"><Logo /><span>© 2026 Renato Rocha · Tráfego pago e crescimento</span><a href="#inicio">Voltar ao topo ↑</a></div></footer><a className="whatsapp-float" href={whatsapp} target="_blank" rel="noreferrer">WA</a>
+  </div>
 }
-
 createRoot(document.getElementById('root')).render(<App />)
