@@ -96,7 +96,7 @@ function App() {
 
       <section className="final-cta"><div className="container"><span className="pill">{isPT ? 'Vagas limitadas para novos clientes' : 'Vagas limitadas para novos clientes'}</span><h2>{ui.finalTitle}</h2><p>{ui.finalText}</p><a className="primary-button" href={whatsapp} target="_blank" rel="noreferrer">{ui.heroCta} <Arrow up /></a><small>{ui.finalSmall}</small></div></section>
     </main>
-    <footer><div className="container footer-inner"><Logo /><span>© 2026 Renato Rocha · Tráfego pago e crescimento</span><a href="#inicio">Voltar ao topo ↑</a></div></footer><a className="whatsapp-float" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Fale com um especialista pelo WhatsApp"><span aria-hidden="true" className="whatsapp-soft-ring" /><img src="/assets/logo-whatsapp.png" alt="WhatsApp" /><span className="whatsapp-tooltip">Fale com um especialista!</span></a>
+    <footer><div className="container footer-inner"><span>© 2026 Renato Rocha · Tráfego pago e crescimento</span><a href="#inicio">Voltar ao topo ↑</a></div></footer><a className="whatsapp-float" href={whatsapp} target="_blank" rel="noreferrer" aria-label="Fale com um especialista pelo WhatsApp"><span aria-hidden="true" className="whatsapp-soft-ring" /><img src="/assets/logo-whatsapp.png" alt="WhatsApp" /><span className="whatsapp-tooltip">Fale com um especialista!</span></a>
   </div>
 }
 createRoot(document.getElementById('root')).render(<App />)
