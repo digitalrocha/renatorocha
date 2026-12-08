@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { MessageCircle } from "lucide-react";
 import { About } from "@/components/site/About";
 import { Contact } from "@/components/site/Contact";
+import { Cases } from "@/components/site/Cases";
 import { Faq } from "@/components/site/Faq";
 import { Footer } from "@/components/site/Footer";
 import { Hero } from "@/components/site/Hero";
@@ -29,6 +30,7 @@ export default function Home() {
         <About />
         <Services />
         <Results />
+        <Cases />
         <Process />
         <Testimonials />
         <Faq />

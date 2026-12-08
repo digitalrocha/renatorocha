@@ -43,7 +43,7 @@ export const proofItems = [
   "Top 10 na Workana",
   "+100 empresas atendidas",
   "5.0 no Google",
-  "+R$ 100 mil/mês gerenciados",
+  "+R$ 1 milhão gerenciados",
   "Google Ads",
   "Meta Ads",
   "Web Analytics",
@@ -128,8 +128,8 @@ export const stats = [
     detail: "reconhecimento profissional",
   },
   {
-    value: "+R$100k",
-    label: "gerenciados por mês",
+    value: "+R$ 1 mi",
+    label: "gerenciados em contas",
     detail: "em Google Ads e Meta Ads",
   },
   {
@@ -228,21 +228,57 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     name: "Danielle Zetter",
-    business: "Cliente Digital Rocha Ads",
+    business: "Cliente de gestão de tráfego",
     quote:
       "Excelente profissional. Muito comprometido com os resultados e a transparência do trabalho.",
   },
   {
     name: "Eneida Nascimento",
-    business: "Cliente Digital Rocha Ads",
+    business: "Cliente de gestão de tráfego",
     quote:
       "Um profissional excelente, super atencioso e bem dedicado! Entrega o que promete de verdade.",
   },
   {
     name: "Igor Matheus",
-    business: "Cliente Digital Rocha Ads",
+    business: "Cliente de gestão de tráfego",
     quote:
       "Ótimo atendimento, muito solícito e rigoroso com os prazos e entregas. Super recomendo.",
+  },
+];
+
+export type CaseStudy = {
+  title: string;
+  segment: string;
+  image: string;
+  cpl: string;
+  average: string;
+  highlights: string[];
+};
+
+export const cases: CaseStudy[] = [
+  {
+    title: "Aquisição com intenção",
+    segment: "Energia solar",
+    image: "/reference/case-solar.jpg",
+    cpl: "R$ 16,33",
+    average: "R$ 50+",
+    highlights: ["67% de economia no custo por lead", "Estrutura de busca focada em intenção"],
+  },
+  {
+    title: "Mais eficiência no funil",
+    segment: "Clínica de estética",
+    image: "/reference/case-estetica-real.png",
+    cpl: "R$ 27,67",
+    average: "R$ 80+",
+    highlights: ["65% de economia no custo por lead", "Públicos e criativos testados continuamente"],
+  },
+  {
+    title: "Escala com previsibilidade",
+    segment: "Instituição de ensino",
+    image: "/reference/case-ensino-real.png",
+    cpl: "R$ 2,12",
+    average: "R$ 15+",
+    highlights: ["86% de economia no custo por lead", "Rastreamento e otimização do funil"],
   },
 ];
 
@@ -250,6 +286,7 @@ export const navLinks = [
   { href: "#sobre", label: "Sobre" },
   { href: "#servicos", label: "Serviços" },
   { href: "#resultados", label: "Resultados" },
+  { href: "#projetos", label: "Projetos" },
   { href: "#processo", label: "Processo" },
   { href: "#faq", label: "Dúvidas" },
 ];

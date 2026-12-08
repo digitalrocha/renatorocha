@@ -11,8 +11,7 @@ import {
 import { site, whatsappLink } from "@/data/site";
 import { Reveal } from "./Reveal";
 
-const heroImage =
-  "/manus-storage/public/async-images/2jtwryn3BxT0LBYipvmwX6/image-1.webp";
+const heroImage = "/reference/foto-renato-nova-qqHj4Lxl.webp";
 
 const metrics = [
   { label: "Custo por lead", hint: "em queda", up: false },
@@ -110,8 +109,8 @@ export function Hero() {
             <div className="relative overflow-hidden rounded-[1.4rem] border border-paper/10">
               <img
                 src={heroImage}
-                alt="Composição abstrata com barras luminosas em verde sobre fundo escuro"
-                className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
+                alt="Renato Rocha, gestor de tráfego pago"
+                className="aspect-[4/3] w-full object-cover object-top lg:aspect-[4/5]"
                 loading="eager"
                 width={800}
                 height={1000}
