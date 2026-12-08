@@ -1,3 +1,4 @@
+import { site } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 type MarkProps = {
@@ -14,7 +15,7 @@ export function LogoMark({ className, variant = "acid" }: MarkProps) {
       viewBox="0 0 40 40"
       className={cn("h-9 w-9", className)}
       role="img"
-      aria-label="Renato Rocha"
+      aria-label={site.brand}
     >
       <rect
         width="40"
@@ -56,7 +57,7 @@ export function Wordmark({ tone = "light" }: { tone?: "light" | "dark" }) {
             isLight ? "text-paper" : "text-ink"
           )}
         >
-          Renato Rocha
+          {site.brand}
         </span>
         <span
           className={cn(
@@ -64,7 +65,7 @@ export function Wordmark({ tone = "light" }: { tone?: "light" | "dark" }) {
             isLight ? "text-paper/55" : "text-ash"
           )}
         >
-          Gestão de tráfego
+          {site.role}
         </span>
       </span>
     </a>

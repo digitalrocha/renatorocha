@@ -8,7 +8,7 @@ import {
   TrendingDown,
   TrendingUp,
 } from "lucide-react";
-import { whatsappLink } from "@/data/site";
+import { site, whatsappLink } from "@/data/site";
 import { Reveal } from "./Reveal";
 
 const heroImage =
@@ -47,31 +47,32 @@ export function Hero() {
 
             <Reveal delay={80}>
               <h1 className="display-tight mt-7 text-[2.6rem] leading-[1.02] sm:text-6xl lg:text-[4.35rem]">
-                Gestão de tráfego pago que traz{" "}
+                Transformamos cliques em{" "}
                 <span className="relative whitespace-nowrap">
-                  <span className="relative z-10">cliente</span>
+                  <span className="relative z-10">clientes reais</span>
                   <span className="absolute inset-x-0 bottom-1.5 z-0 h-[0.32em] bg-acid/85" />
                 </span>
-                ,<br className="hidden sm:block" /> não só clique.
+                .<br className="hidden sm:block" />
               </h1>
             </Reveal>
 
             <Reveal delay={160}>
               <p className="mt-7 max-w-xl text-[1.05rem] leading-relaxed text-paper/70">
-                Sou o Renato Rocha, gestor de tráfego há mais de 5 anos.
-                Estruturo, testo e otimizo campanhas no Google, Meta e TikTok
-                para negócios de vários segmentos — e também desenho a página
-                que recebe esse tráfego.
+                A {site.brand} cria e gerencia campanhas no Google Ads e Meta
+                Ads focadas em gerar leads qualificados, reduzir seu custo por
+                cliente e aumentar suas vendas com previsibilidade.
               </p>
             </Reveal>
 
             <Reveal delay={240}>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <a
-                  href="#contato"
+                  href={whatsappLink || "#contato"}
+                  target={whatsappLink ? "_blank" : undefined}
+                  rel={whatsappLink ? "noreferrer" : undefined}
                   className="group inline-flex items-center justify-center gap-2 rounded-full bg-acid px-7 py-4 text-sm font-semibold text-ink transition-all duration-200 hover:bg-acid/90 hover:shadow-[0_0_0_6px_rgba(199,240,74,0.12)]"
                 >
-                  Quero um diagnóstico
+                  Falar com especialista no WhatsApp
                   <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
                 </a>
                 <a
@@ -80,7 +81,7 @@ export function Hero() {
                   rel={whatsappLink ? "noreferrer" : undefined}
                   className="group inline-flex items-center justify-center gap-2 rounded-full border border-paper/20 px-7 py-4 text-sm font-medium text-paper transition-colors hover:border-paper/40 hover:bg-paper/[0.04]"
                 >
-                  {whatsappLink ? "Falar no WhatsApp" : "Ver o que eu faço"}
+                  {whatsappLink ? "Quero um diagnóstico" : "Ver o que eu faço"}
                   <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                 </a>
               </div>
@@ -110,7 +111,7 @@ export function Hero() {
               <img
                 src={heroImage}
                 alt="Composição abstrata com barras luminosas em verde sobre fundo escuro"
-                className="aspect-[4/5] w-full object-cover"
+                className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
                 loading="eager"
                 width={800}
                 height={1000}

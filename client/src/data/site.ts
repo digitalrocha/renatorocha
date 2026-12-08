@@ -4,17 +4,18 @@
  */
 
 export const site = {
+  brand: "Digital Rocha Ads",
   name: "Renato Rocha",
-  role: "Gestor de Tráfego Pago",
-  tagline: "Tráfego pago com foco em venda, não em curtida.",
+  role: "Especialista em tráfego pago",
+  tagline: "Transformamos cliques em clientes reais.",
 
   /**
    * WhatsApp no formato internacional, somente dígitos (ex.: "5521999999999").
    * Enquanto estiver vazio, o site usa o formulário de contato como CTA principal.
    */
-  whatsapp: "",
+  whatsapp: "5577988180629",
   whatsappMessage:
-    "Olá, Renato! Vim pelo site e quero um diagnóstico das minhas campanhas.",
+    "Olá, vim pelo site da Digital Rocha Ads e gostaria de falar com um especialista.",
 
   /** E-mail de contato (ex.: "contato@seudominio.com.br"). */
   email: "",
@@ -40,15 +41,13 @@ export const contactHref = whatsappLink || "#contato";
 
 export const proofItems = [
   "Top 10 na Workana",
-  "+5 anos de experiência",
+  "+100 empresas atendidas",
+  "5.0 no Google",
+  "+R$ 100 mil/mês gerenciados",
   "Google Ads",
   "Meta Ads",
-  "TikTok Ads",
-  "Landing pages",
-  "E-commerce",
-  "Serviços locais",
-  "Clínicas e saúde",
-  "Infoprodutos",
+  "Web Analytics",
+  "Gestão estratégica",
 ];
 
 export const segments = [
@@ -73,70 +72,70 @@ export type Service = {
 export const services: Service[] = [
   {
     index: "01",
-    title: "Gestão de tráfego pago",
+    title: "Google Ads",
     description:
-      "Campanhas no Google, Meta e TikTok com verba sob controle e decisão baseada no que a conta mostra, não em achismo.",
+      "Campanhas de Pesquisa, Display e Performance Max estruturadas para captar a demanda ativa do seu mercado.",
     bullets: [
-      "Estrutura de conta, públicos e criativos",
-      "Acompanhamento próximo do investimento",
-      "Ajuste de lance e orçamento por resultado",
+      "Palavras-chave com intenção de compra",
+      "Estrutura de conta e conversões",
+      "Otimização de lances e orçamento",
     ],
     icon: "target",
   },
   {
     index: "02",
-    title: "Estrutura de campanhas e otimização",
+    title: "Meta Ads",
     description:
-      "A conta organizada em funil, para você entender de onde vem cada conversa e cada venda.",
+      "Anúncios no Facebook e Instagram para gerar demanda, distribuir conteúdo e captar leads qualificados.",
     bullets: [
-      "Funil de topo, meio e fundo",
-      "Testes A/B de criativos e páginas",
+      "Criativos e públicos por etapa do funil",
       "Remarketing e públicos semelhantes",
+      "Testes contínuos de mensagem e oferta",
     ],
     icon: "layers",
   },
   {
     index: "03",
-    title: "Estratégia por segmento",
+    title: "Web Analytics",
     description:
-      "Cada negócio tem um ciclo de venda diferente. A campanha acompanha o seu, do primeiro contato ao fechamento.",
+      "Rastreamento para saber de onde veio cada lead e quanto custa cada oportunidade para o negócio.",
     bullets: [
-      "Diagnóstico de concorrência e oferta",
-      "Metas de custo por lead ou por venda",
-      "Mensagem ajustada para cada público",
+      "Google Tag Manager e eventos",
+      "Pixel e API de Conversões",
+      "Painel com métricas que importam",
     ],
     icon: "route",
   },
   {
     index: "04",
-    title: "Web design e landing pages",
+    title: "Gestão estratégica",
     description:
-      "A página que recebe o clique também precisa vender. Crio sites e landing pages pensados para conversão, não só para ficar bonito.",
+      "Não rodamos apenas anúncios: alinhamos metas, oferta e processo comercial para transformar tráfego em vendas.",
     bullets: [
-      "Landing pages rápidas e responsivas",
-      "Copy e provas sociais no lugar certo",
-      "Integração com WhatsApp e formulários",
+      "Diagnóstico do funil comercial",
+      "Relatórios sem métricas de vaidade",
+      "Atendimento direto com quem opera",
     ],
     icon: "layout",
   },
 ];
 
 export const stats = [
-  { value: "+5", label: "anos de experiência", detail: "com tráfego pago" },
+  { value: "+100", label: "empresas atendidas", detail: "em todo o Brasil" },
   {
     value: "Top 10",
-    label: "na Workana",
-    detail: "entre os profissionais da plataforma",
+    label: "na Workana Brasil",
+    detail: "reconhecimento profissional",
   },
   {
-    value: "Diversos",
-    label: "segmentos atendidos",
-    detail: "do comércio local ao e-commerce",
+    value: "+R$100k",
+    label: "gerenciados por mês",
+    detail: "em Google Ads e Meta Ads",
   },
   {
-    value: "Semanal",
-    label: "ritmo de otimização",
-    detail: "com relatório do que mudou",
+    value: "5.0",
+    label: "avaliação no Google",
+    detail: "segundo o perfil público",
   },
 ];
 
@@ -226,7 +225,26 @@ export type Testimonial = {
   quote: string;
 };
 
-export const testimonials: Testimonial[] = [];
+export const testimonials: Testimonial[] = [
+  {
+    name: "Danielle Zetter",
+    business: "Cliente Digital Rocha Ads",
+    quote:
+      "Excelente profissional. Muito comprometido com os resultados e a transparência do trabalho.",
+  },
+  {
+    name: "Eneida Nascimento",
+    business: "Cliente Digital Rocha Ads",
+    quote:
+      "Um profissional excelente, super atencioso e bem dedicado! Entrega o que promete de verdade.",
+  },
+  {
+    name: "Igor Matheus",
+    business: "Cliente Digital Rocha Ads",
+    quote:
+      "Ótimo atendimento, muito solícito e rigoroso com os prazos e entregas. Super recomendo.",
+  },
+];
 
 export const navLinks = [
   { href: "#sobre", label: "Sobre" },

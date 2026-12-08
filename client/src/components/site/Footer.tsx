@@ -14,7 +14,7 @@ export function Footer() {
               <LogoMark className="h-10 w-10" />
               <div>
                 <p className="font-display text-base font-semibold">
-                  {site.name}
+                  {site.brand}
                 </p>
                 <p className="label-mono text-[9px] text-paper/45">
                   {site.role}
@@ -22,9 +22,8 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-5 max-w-sm text-[13.5px] leading-relaxed text-paper/55">
-              Gestão de tráfego pago no Google, Meta e TikTok, com estruturação
-              de campanhas, otimização contínua e criação de páginas que
-              convertem. {site.location}.
+              Campanhas no Google Ads e Meta Ads, analytics e gestão estratégica
+              para transformar cliques em clientes reais. {site.location}.
             </p>
           </div>
 

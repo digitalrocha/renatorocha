@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { MessageCircle } from "lucide-react";
 import { About } from "@/components/site/About";
 import { Contact } from "@/components/site/Contact";
 import { Faq } from "@/components/site/Faq";
@@ -10,8 +11,9 @@ import { ProofStrip } from "@/components/site/ProofStrip";
 import { Results } from "@/components/site/Results";
 import { Services } from "@/components/site/Services";
 import { Testimonials } from "@/components/site/Testimonials";
+import { whatsappLink } from "@/data/site";
 
-const title = "Renato Rocha | Gestão de Tráfego Pago para Vender Mais";
+const title = "Digital Rocha Ads | Tráfego Pago para Vender Mais";
 
 export default function Home() {
   useEffect(() => {
@@ -33,6 +35,19 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      {whatsappLink ? (
+        <a
+          href={whatsappLink}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Falar com especialista no WhatsApp"
+          className="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-acid px-4 py-3 text-[12px] font-semibold text-ink shadow-[0_12px_28px_-10px_rgba(0,0,0,0.55)] transition-transform hover:-translate-y-1 sm:bottom-6 sm:right-6 sm:px-5 sm:py-3.5 sm:text-sm"
+        >
+          <MessageCircle className="h-4 w-4" />
+          <span className="hidden sm:inline">Falar no WhatsApp</span>
+          <span className="sm:hidden">WhatsApp</span>
+        </a>
+      ) : null}
     </div>
   );
 }

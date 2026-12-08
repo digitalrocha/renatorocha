@@ -64,13 +64,16 @@ export function Navbar() {
               target={whatsappLink ? "_blank" : undefined}
               rel={whatsappLink ? "noreferrer" : undefined}
               className={cn(
-                "hidden items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-200 sm:inline-flex",
+                "inline-flex items-center gap-2 rounded-full px-3.5 py-2.5 text-[12px] font-semibold transition-all duration-200 sm:px-5 sm:text-sm",
                 solid
                   ? "bg-ink text-paper hover:bg-ink-soft"
                   : "bg-acid text-ink hover:bg-acid/90"
               )}
             >
-              {whatsappLink ? "Falar no WhatsApp" : "Diagnóstico gratuito"}
+              <span className="hidden sm:inline">
+                {whatsappLink ? "Falar no WhatsApp" : "Diagnóstico gratuito"}
+              </span>
+              <span className="sm:hidden">WhatsApp</span>
               <ArrowUpRight className="h-4 w-4" />
             </a>
 
