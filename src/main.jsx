@@ -28,6 +28,7 @@ const cases = [
   { image: '/assets/case-estetica-real.png', title: 'Clínica de Estética', cpl: 'R$ 27,67', average: 'R$ 80+', economy: '65%', note: '3x mais eficiente que a média do mercado' },
   { image: '/assets/case-ensino-real.png', title: 'Instituição de Ensino', cpl: 'R$ 2,12', average: 'R$ 15+', economy: '86%', note: '7x mais eficiente que a média do mercado' },
   { image: '/manus-storage/public/async-images/dJqS2pHg4rSkeKSdCTHSUA/image-1.webp', title: 'Clínica Odontológica', cpl: 'R$ 60,13', benchmarkLabel: 'Cliques', benchmarkValue: '629', economy: '67', economyLabel: 'conversões', note: 'Custo por conversão no período com campanhas de Pesquisa.' },
+  { image: '/manus-storage/public/async-images/d5CFs42utpq8uyEfJQtx6M/image-1.webp', title: 'Climatização', cpl: 'R$ 14,78', benchmarkLabel: 'Cliques', benchmarkValue: '750', economy: '251', economyLabel: 'conversões', note: 'Custo por conversão no período com campanhas de Pesquisa.' },
 ]
 const testimonials = [
   ['Excelente profissional. Muito comprometido com os resultados e a transparência do trabalho.', 'Danielle Zetter'],
