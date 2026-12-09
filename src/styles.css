@@ -17,3 +17,4 @@
 @keyframes whatsapp-soft-ring{0%{opacity:.65;transform:scale(1)}to{opacity:0;transform:scale(1.7)}}
 @media(prefers-reduced-motion:no-preference){.whatsapp-soft-ring{animation:2.8s ease-out infinite whatsapp-soft-ring}}
 @media(prefers-reduced-motion:reduce){.whatsapp-soft-ring{animation:none}}
+@media(max-width:620px){.whatsapp-float .whatsapp-soft-ring{display:block}}
