@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 
-const whatsapp = 'https://wa.me/5577988180629?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Renato%20Rocha%20e%20gostaria%20de%20falar%20sobre%20tr%C3%A1fego%20pago.'
+const whatsapp = 'https://wa.me/5577988180629?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20tenho%20interesse%20em%20contratar%20o%20servi%C3%A7o%20de%20gest%C3%A3o%20de%20tr%C3%A1fego%20pago.%20Gostaria%20de%20saber%20mais%21'
 
 function Arrow({ up = false }) { return <svg viewBox="0 0 18 18" aria-hidden="true"><path d={up ? 'M4 14 14 4M6 4h8v8' : 'M2 9h13M10 4l5 5-5 5'} /></svg> }
 function Check() { return <svg viewBox="0 0 18 18" aria-hidden="true"><path d="m3 9 3.2 3.2L15 4.8" /></svg> }
