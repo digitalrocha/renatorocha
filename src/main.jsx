@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 
@@ -45,6 +45,16 @@ function App() {
   const isPT = locale === 'pt-PT'
   const activeServices = isPT ? servicesPT : services
   const activeStats = isPT ? [['+5 anos', 'de experiência'], ['+R$ 1 mi', 'geridos em contas'], ['+100', 'contas e empresas'], ['Top 10', 'profissionais da Workana']] : stats
+  useEffect(() => {
+    const trackWhatsAppContact = () => {
+      if (typeof window.fbq === 'function') {
+        window.fbq('track', 'Contact', { content_name: 'WhatsApp CTA' })
+      }
+    }
+    const whatsappLinks = document.querySelectorAll('a[href*="wa.me/"]')
+    whatsappLinks.forEach((link) => link.addEventListener('click', trackWhatsAppContact))
+    return () => whatsappLinks.forEach((link) => link.removeEventListener('click', trackWhatsAppContact))
+  }, [])
   const ui = isPT ? {
     nav: ['Diferenciais', 'Sobre Renato', 'Resultados', 'Serviços', 'Testemunhos'],
     headerCta: 'Fale com um especialista',
